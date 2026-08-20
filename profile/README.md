@@ -1,22 +1,20 @@
 # Provora
 
-AI agents are only as good as the tools they can call. Most APIs were designed for human developers, and agents routinely pick the wrong endpoint, pass the wrong arguments, or misread the response. Provora exists to close that gap.
+Provora is building **Release Passport**: portable, independently reviewable evidence for AI agent-interface releases.
 
-We build infrastructure that turns any API into a hosted [MCP](https://modelcontextprotocol.io) server agents can actually use, then proves it keeps working with scheduled multi-model evaluations. Every claim is backed by a reproducible eval run, not a demo.
+It is designed to make four things clear: what was evaluated, under which declared conditions, what failed, and what remains uncertain. Evidence should travel with a release instead of depending on unsupported claims.
 
-## What we make
+## Principles
 
-**provora-eval** is our open-source evaluation CLI. Point it at any MCP server, yours or anyone's, and it runs prompt-to-tool test cases across multiple LLMs, asserting on tool selection, argument matching, latency, and judged response quality. Machine-readable reports, CI-friendly exit codes, zero platform coupling.
+- Security by design
+- Reliability backed by evidence
+- Transparency about limitations
+- Scalability without weakened controls
 
-```sh
-npm install provora-eval
-```
+## Status
 
-The hosted platform builds on the same eval semantics: nightly runs against current models, regression baselines, deploy gates, and a public Agent-Readiness Score with a published methodology.
+Provora is pre-release. Repository code, prototypes, and evaluations are not described as a shipped customer product.
 
-## Links
+## Contact
 
-- Website: [provora.dev](https://provora.dev)
-- npm: [provora-eval](https://www.npmjs.com/package/provora-eval)
-
-Questions or feedback: contact@provora.dev
+[contact@provora.dev](mailto:contact@provora.dev)
